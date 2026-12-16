@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://static.lookah.com/lookah/logos/logo.png" alt="LOOKAH" width="240">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="LOOKAH" width="240">
+  </picture>
 </p>
 
 <p align="center">
