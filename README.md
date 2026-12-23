@@ -41,6 +41,11 @@ LOOKAH is a brand renowned for exceptional quality and innovative design. We dev
 - [Warranty Service](https://www.lookah.com/warranty) · [Warranty & Returns](https://www.lookah.com/pages/returns)
 - [FAQ](https://www.lookah.com/faq)
 
+## Free Engineering Tools
+
+- **[Heating Wire & Coil Calculators (Website)](https://www.lookah.com/tools/)** — Ohm's Law & power, target wattage, TCR coil temperature & R–T curve, 13-alloy wire library, adiabatic heat-up estimate, and coil resistance calculator.
+- **[lookah-official/coil-calculator (Open Source & GitHub Pages)](https://github.com/lookah-official/coil-calculator)** — MIT-licensed offline single-file web app ([Live Demo](https://lookah-official.github.io/coil-calculator/)) and zero-dependency TypeScript/JavaScript calculation library.
+
 ## On GitHub
 
 This account hosts LOOKAH's official open-source projects and technical resources.
